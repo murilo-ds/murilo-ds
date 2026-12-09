@@ -13,6 +13,7 @@ Também mantenho o Sinapsando, projeto de divulgação de Ciência de Dados e IA
 
 ## Projetos em destaque
 
+- **ecos-sinteticos-piloto** - Piloto do TCC Ecos Sintéticos, detecção forense de deepfakes de áudio, código apenas, sem dados de participantes.
 - **validador-csv** - CLI em Python que audita arquivos CSV contra um contrato em JSON (schema, tipos, regras de domínio e relatório). Trabalho em grupo da disciplina de Engenharia de Software.
 - **portfolio** - site do meu portfólio, publicado com GitHub Pages.
 - **links** - página única com meus links profissionais.
