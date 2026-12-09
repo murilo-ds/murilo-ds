@@ -1,16 +1,18 @@
-## Hi there 👋
+# Murilo Pereira
 
-<!--
-**murilo-ds/murilo-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tecnologo em Ciencia de Dados na UEPB, Campus V, Joao Pessoa, com conclusao prevista para agosto de 2027.
 
-Here are some ideas to get you started:
+Trabalho com dados, machine learning e automacao. Meu TCC, "Ecos Sinteticos", investiga deteccao forense de deepfakes de audio com sotaques do Nordeste.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tambem mantenho o Sinapsando, projeto de divulgacao de Ciencia de Dados e IA.
+
+- Portfolio: https://murilo-ds.github.io/portfolio/
+- Links: https://murilo-ds.github.io/links/
+- LinkedIn: https://www.linkedin.com/in/murilo-pereira-ds
+- Contato (Sinapsando): sinapsando.contatobr@gmail.com
+
+## Projetos em destaque
+
+- **validador-csv** - CLI em Python que audita arquivos CSV contra um contrato em JSON (schema, tipos, regras de dominio e relatorio). Trabalho em grupo da disciplina de Engenharia de Software.
+- **portfolio** - site do meu portfolio, publicado com GitHub Pages.
+- **links** - pagina unica com meus links profissionais.
