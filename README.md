@@ -1,6 +1,6 @@
 # Murilo Pereira
 
-Tecnólogo em Ciência de Dados na UEPB, Campus V, João Pessoa, com conclusão prevista para agosto de 2027.
+Estudo Ciência de Dados na UEPB, Campus V, em João Pessoa, com conclusão prevista para agosto de 2027.
 
 Trabalho com dados, machine learning e automação. Meu TCC, "Ecos Sintéticos", investiga detecção forense de deepfakes de áudio com sotaques do Nordeste.
 
@@ -13,7 +13,7 @@ Também mantenho o Sinapsando, projeto de divulgação de Ciência de Dados e IA
 
 ## Projetos em destaque
 
-- **ecos-sinteticos-piloto** - Piloto do TCC Ecos Sintéticos, detecção forense de deepfakes de áudio, código apenas, sem dados de participantes.
+- **ecos-sinteticos-piloto** - Código do piloto do meu TCC, Ecos Sintéticos, de detecção forense de deepfakes de áudio. Os dados dos participantes ficam fora do repositório.
 - **validador-csv** - CLI em Python que audita arquivos CSV contra um contrato em JSON (schema, tipos, regras de domínio e relatório). Trabalho em grupo da disciplina de Engenharia de Software.
 - **portfolio** - site do meu portfólio, publicado com GitHub Pages.
 - **links** - página única com meus links profissionais.
