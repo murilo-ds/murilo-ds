@@ -4,6 +4,8 @@ Estudo Ciência de Dados na UEPB, Campus V, em João Pessoa, com conclusão prev
 
 Trabalho com dados, machine learning e automação. Meu TCC, "Ecos Sintéticos", investiga detecção forense de deepfakes de áudio com sotaques do Nordeste.
 
+Minha área de interesse é ciência de dados aplicada a cibersegurança e perícia forense digital. Sigo em formação com o Hackers do Bem e com o curso Cyber Security: Digital Forensics, da Macquarie University, os dois em andamento.
+
 Também mantenho o Sinapsando, projeto de divulgação de Ciência de Dados e IA.
 
 - Portfólio: https://murilo-ds.github.io/portfolio/
