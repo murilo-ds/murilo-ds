@@ -15,7 +15,8 @@ Também mantenho o Sinapsando, projeto de divulgação de Ciência de Dados e IA
 
 ## Projetos em destaque
 
-- **ecos-sinteticos-piloto** - Código do piloto do meu TCC, Ecos Sintéticos, de detecção forense de deepfakes de áudio. Os dados dos participantes ficam fora do repositório.
+- **ecos-sinteticos-piloto** - Código do piloto do meu TCC, Ecos Sintéticos, de detecção forense de deepfakes de áudio com sotaques do Nordeste. Os dados dos participantes ficam fora do repositório.
+- **analises-de-dados** - Três notebooks de análise e modelagem: limpeza e integração de dados de e-commerce, aprovação de empréstimos com Random Forest e um experimento de PCA em risco de crédito.
+- **auditia** - Auditoria estatística de alertas de detectores de IA em textos acadêmicos, com taxa de falso alarme, intervalo de confiança e resposta Indeterminado quando não há evidência aplicável. Trabalho em grupo do Projeto Integrador III.
 - **validador-csv** - CLI em Python que audita arquivos CSV contra um contrato em JSON (schema, tipos, regras de domínio e relatório). Trabalho em grupo da disciplina de Engenharia de Software.
-- **portfolio** - site do meu portfólio, publicado com GitHub Pages.
-- **links** - página única com meus links profissionais.
+
